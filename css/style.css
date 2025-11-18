@@ -1,0 +1,654 @@
+/* ======== GLOBAL STYLE ======== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #fff8f0;
+  color: #333;
+  overflow-x: hidden;
+}
+
+/* ======== NAVBAR ======== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+  background-color: #ff9b42;
+  color: white;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.navbar-logo {
+  font-weight: 700;
+  font-size: 1.3rem;
+  text-transform: uppercase;
+  color: white;
+}
+
+.navbar-logo span {
+  color: #ffe8d6;
+}
+
+.navbar-nav a {
+  color: white;
+  margin: 0 1rem;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar-nav a:hover {
+  color: #333;
+  background-color: #fff8f0;
+  padding: 0.3rem 0.8rem;
+  border-radius: 8px;
+}
+
+.navbar-extra a {
+  color: white;
+  margin-left: 10px;
+  transition: 0.3s;
+}
+
+.navbar-extra a:hover {
+  color: #333;
+}
+
+/* ======== HERO SECTION ======== */
+.hero {
+  background: url('../img/foto.jpg') center/cover no-repeat;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.mask-container {
+  background-color: rgba(0,0,0,0.55);
+  padding: 3rem;
+  border-radius: 15px;
+}
+
+.hero .content {
+  text-align: center;
+  color: #fff;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+  margin-bottom: 1rem;
+}
+
+.hero h1 span {
+  color: #ff9b42;
+}
+
+.hero p {
+  margin-bottom: 2rem;
+  font-size: 1rem;
+}
+
+.cta {
+  background-color: #ff9b42;
+  color: white;
+  padding: 0.7rem 1.5rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.cta:hover {
+  background-color: #ff7a00;
+}
+
+/* ======== ABOUT SECTION ======== */
+.about {
+  padding: 6rem 5%;
+  background-color: #fff;
+  text-align: center;
+}
+
+.about h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.about h2 span {
+  color: #ff7a00;
+}
+
+.about .row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-img img {
+  width: 350px;
+  border-radius: 20px;
+  margin-right: 2rem;
+}
+
+.about .content {
+  max-width: 500px;
+  text-align: left;
+}
+
+/* ======== MENU SECTION ======== */
+.menu {
+  padding: 6rem 5%;
+  background-color: #fff8f0;
+  text-align: center;
+}
+
+.menu h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.menu h2 span {
+  color: #ff7a00;
+}
+
+.menu p {
+  margin-bottom: 2rem;
+}
+
+.menu .row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.menu-card {
+  background-color: white;
+  border-radius: 15px;
+  width: 230px;
+  padding: 1rem;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.menu-card:hover {
+  transform: translateY(-8px);
+}
+
+.menu-card-img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.menu-card-title {
+  margin-top: 1rem;
+  font-size: 1.2rem;
+  color: #ff7a00;
+}
+
+.menu-card-price {
+  font-weight: 600;
+  color: #333;
+}
+
+/* ======== PRODUCT SECTION ======== */
+.products {
+  padding: 6rem 5%;
+  background-color: #fff;
+  text-align: center;
+}
+
+.products h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.products h2 span {
+  color: #ff7a00;
+}
+
+.products .row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.product-card {
+  background-color: #fff8f0;
+  border-radius: 15px;
+  width: 250px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+  overflow: hidden;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-image img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.product-content {
+  padding: 1rem;
+}
+
+.product-content h3 {
+  color: #ff7a00;
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.product-stars i {
+  color: #ffcc00; /* warna emas solid */
+  opacity: 1;     /* pastikan tidak transparan */
+  text-shadow: 0 0 3px rgba(0, 0, 0, 0.3); /* opsional: efek bersinar agar lebih jelas */
+}
+
+.product-price {
+  margin-top: 0.5rem;
+  font-weight: 600;
+}
+
+.product-price span {
+  text-decoration: line-through;
+  color: #888;
+  margin-left: 5px;
+}
+
+/* ======== SHOPPING CART ======== */
+.shopping-cart {
+  position: fixed;
+  top: 80px;
+  right: 20px;
+  background: #fff;
+  border: 2px solid #ff9b42;
+  border-radius: 15px;
+  padding: 1rem;
+  width: 300px;
+  display: none;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+  z-index: 9999;
+}
+
+.shopping-cart.active {
+  display: block;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.cart-item img {
+  width: 50px;
+  border-radius: 8px;
+  margin-right: 10px;
+}
+
+.item-detail h3 {
+  font-size: 14px;
+  margin: 0;
+}
+
+.item-price {
+  font-size: 12px;
+  color: #ff7a00;
+}
+
+.cart-total {
+  text-align: center;
+  margin-top: 10px;
+}
+
+#checkout-btn {
+  background: #ff7a00;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  font-weight: 600;
+}
+
+#checkout-btn:hover {
+  background: #e06d00;
+}
+
+/* ======== QTY CONTROL ======== */
+.qty-control {
+  display: flex;
+  align-items: center;
+  margin-top: 5px;
+}
+
+.qty-btn {
+  background: #ff7a00;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 3px 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.qty-btn:hover {
+  background: #e06d00;
+}
+
+.qty {
+  margin: 0 8px;
+  font-weight: bold;
+}
+
+/* ======== CONTACT SECTION ======== */
+.contact {
+  padding: 6rem 5%;
+  background-color: #fff8f0;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.contact h2 span {
+  color: #ff7a00;
+}
+
+.contact .row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2rem;
+}
+
+.contact iframe {
+  border-radius: 15px;
+  width: 400px;
+  height: 300px;
+}
+
+.contact form {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 15px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+  width: 350px;
+}
+
+.input-group {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  padding: 0.5rem;
+}
+
+.input-group i {
+  margin-right: 0.5rem;
+  color: #ff7a00;
+}
+
+.input-group input {
+  border: none;
+  outline: none;
+  flex: 1;
+}
+
+.btn {
+  background-color: #ff7a00;
+  color: white;
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #e06d00;
+}
+
+/* ======== FOOTER ======== */
+footer {
+  background-color: #ff9b42;
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+footer .socials a {
+  color: white;
+  margin: 0 10px;
+  transition: 0.3s;
+}
+
+footer .socials a:hover {
+  color: #333;
+}
+
+footer .links a {
+  display: inline-block;
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+footer .links a:hover {
+  color: #333;
+}
+
+footer .credit {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+footer .credit a {
+  color: #ffe8d6;
+  text-decoration: none;
+}
+
+/* ======== RESPONSIVE ======== */
+@media (max-width: 768px) {
+  .navbar-nav {
+    display: none;
+  }
+
+  .about .row,
+  .menu .row,
+  .products .row,
+  .contact .row {
+    flex-direction: column;
+  }
+
+  .about-img img {
+    margin-right: 0;
+    margin-bottom: 1rem;
+  }
+
+  .menu-card, .product-card {
+    width: 80%;
+  }
+
+  .shopping-cart {
+    width: 90%;
+    right: 5%;
+  }
+}
+/* ======== KERANJANG INFO ======== */
+.keranjang-info {
+  position: fixed;
+  top: 70px;
+  right: 20px;
+  background-color: #ff9b42;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  font-weight: 600;
+  z-index: 999;
+}
+
+.shopping-cart {
+  position: fixed;
+  top: 70px;
+  right: 20px;
+  width: 300px;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  display: none;
+  max-height: 400px;
+  overflow-y: auto;
+  z-index: 9999;
+}
+
+.shopping-cart.active {
+  display: block;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 8px;
+}
+
+.cart-item img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-right: 10px;
+}
+
+.empty-cart {
+  text-align: center;
+  color: #777;
+  padding: 20px;
+}
+
+.btn-hapus-semua {
+  width: 100%;
+  background-color: #e63946;
+  color: #fff;
+  border: none;
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 10px;
+  transition: 0.2s;
+}
+
+.btn-hapus-semua:hover {
+  background-color: #d62828;
+}
+
+.search-form {
+  display: none;
+  position: fixed;
+  top: 70px;
+  right: 2rem;
+  background: #fff;
+  padding: 0.8rem 1rem;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  z-index: 999;
+}
+
+.search-form.active {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+#search-box {
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+#close-search {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-pesan-sekarang {
+  display: block;
+  width: 90%;
+  margin: 10px auto 15px auto;
+  padding: 10px;
+  background-color: #28a745;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  text-align: center;
+  transition: 0.3s;
+}
+.btn-pesan-sekarang:hover {
+  background-color: #1f7c34;
+}
+
+/* ======== STYLING BINTANG PRODUK ======== */
+.product-stars {
+  display: flex;
+  justify-content: center;
+  margin: 8px 0;
+}
+
+.product-stars svg {
+  stroke: #FFD700 !important; /* garis luar bintang */
+  fill: #FFD700 !important;   /* isi dalam bintang */
+  opacity: 1 !important;
+  width: 20px;
+  height: 20px;
+  margin: 0 2px;
+  transition: 0.2s ease;
+}
+
+/* Warna bintang kosong (nonaktif) */
+.product-stars .inactive svg {
+  stroke: #ccc !important;
+  fill: none !important;
+}
+
+/* Efek hover opsional */
+.product-stars svg:hover {
+  transform: scale(1.1);
+}

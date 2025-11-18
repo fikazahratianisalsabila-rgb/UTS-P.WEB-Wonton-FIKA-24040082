@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wonton & Mie Jebew</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet" />
+
+  <!-- Feather Icons -->
+  <script src="https://unpkg.com/feather-icons"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <!-- Navbar Start -->
+  <nav class="navbar">
+    <a href="#" class="navbar-logo">Wonton <span>& Mie Jebew</span></a>
+
+    <div class="navbar-nav">
+      <a href="#home">Home</a>
+      <a href="#about">Tentang Kami</a>
+      <a href="#menu">Menu</a>
+      <a href="#product">Favorit</a>
+      <a href="#contact">Kontak</a>
+    </div>
+    <div class="navbar-extra">
+      <a href="#" id="search-button"><i data-feather="search"></i></a>
+      <a href="#" id="shopping-cart-button"><i data-feather="shopping-cart"></i></a>
+    </div>
+  </nav>
+
+   <!-- Navbar End -->
+
+  <!-- Search Form -->
+<div class="search-form" id="search-form">
+  <input type="text" id="search-box" placeholder="Cari menu favoritmu..." />
+  <button id="close-search"><i data-feather="x"></i></button>
+</div>
+
+  <!-- Info Total Keranjang -->
+   <div class="keranjang-info">
+  🛒 <span class="keranjang-jumlah">0</span> item | 
+  Total: Rp <span class="keranjang-total">0</span>
+</div>
+
+  <!-- Shopping Cart -->
+<div class="shopping-cart">
+  <div class="cart-item">
+    <img src="img/wonton.jpg" alt="Wonton Goreng" />
+    <div class="item-detail">
+      <h3>Wonton Goreng</h3>
+      <div class="item-price">IDR 15K</div>
+    </div>
+    <i data-feather="trash-2" class="remove-item"></i>
+  </div>
+
+  <div class="cart-item">
+    <img src="img/miejebew.jpg" alt="Mie Jebew" />
+    <div class="item-detail">
+      <h3>Mie Jebew</h3>
+      <div class="item-price">IDR 18K</div>
+    </div>
+    <i data-feather="trash-2" class="remove-item"></i>
+  </div>
+</div>
+
+<!-- Shopping Cart End -->
+
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="mask-container">
+      <main class="content">
+        <h1>Rasakan <span>Kelezatan</span> Wonton & Mie Jebew!</h1>
+        <p>Lezat, gurih, dan pedasnya bikin nagih. Cocok untuk semua suasana!</p>
+        <a href="#menu" class="cta">Pesan Sekarang</a>
+      </main>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2><span>Tentang</span> Kami</h2>
+    <div class="row">
+      <div class="about-img">
+        <img src="img/1.jpg" alt="Tentang Kami" /><br>
+        <img src="img/jebew.jpg" alt="Tentang Kami" />
+      </div>
+      <div class="content">
+        <h3>Selamat Datang Di Wonton dan Mie Jebew</h3>
+        <p>
+          Kami adalah tempat makan yang menghadirkan cita rasa khas Asia dengan sentuhan kekinian. 
+          Berdiri dari kecintaan kami terhadap kuliner, Wonton dan Mie Jebew hadir untuk memanjakan lidah para pecinta mie dan wonton 
+          dengan rasa gurih, segar, dan autentik.
+        </p>
+        <p>
+          Setiap mangkuk mie jebew kami dibuat dari bahan pilihan berkualitas tinggi, dipadukan dengan bumbu rahasia yang diolah dengan penuh cinta. 
+          Begitu juga dengan wonton kami kulitnya lembut, isiannya gurih, dan disajikan hangat untuk memberikan pengalaman makan yang tak terlupakan.
+        </p>
+        <p>
+          Kami percaya bahwa makanan bukan hanya sekadar pengisi perut, tapi juga cara untuk berbagi kebahagiaan. 
+          Karena itu, kami selalu berkomitmen memberikan:
+        </p>
+        <ul>
+          <li>🍜 Rasa terbaik dari bahan segar pilihan</li>
+          <li>❤ Pelayanan ramah dan cepat</li>
+          <li>🏠 Suasana nyaman untuk makan di tempat</li>
+          <li>📦 Layanan pesan antar untuk kamu yang ingin menikmati di rumah</li>
+        </ul>
+        <p>
+          <strong>Wonton dan Mie Jebew</strong> bukan hanya sekadar kuliner — ini adalah pengalaman rasa yang bikin kamu balik lagi!
+        </p>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section class="menu" id="menu">
+  <h2><span>Menu</span> Kami</h2>
+  <p>Pilih menu favoritmu dan rasakan kenikmatannya!</p>
+
+  <div class="row">
+    <!-- Wonton Goreng -->
+    <div class="menu-card">
+      <img src="img/wonton.jpg" alt="Wonton Goreng" class="menu-card-img">
+      <h3 class="menu-card-title">Wonton Goreng</h3>
+      <p class="menu-card-price">Rp 15.000</p>
+
+      <label for="level-wonton-goreng">Level Pedas:</label>
+      <select id="level-wonton-goreng" class="level-select">
+        <option value="0">Tidak Pedas</option>
+        <option value="1">Level 1</option>
+        <option value="2">Level 2</option>
+        <option value="3">Level 3</option>
+      </select>
+      <button class="btn-add" data-id="1">Tambah ke Keranjang</button>
+    </div>
+
+    <!-- Wonton Chili Oil -->
+    <div class="menu-card">
+      <img src="img/chilioil.jpg" alt="Wonton Chili Oil" class="menu-card-img">
+      <h3 class="menu-card-title">Wonton Chili Oil</h3>
+      <p class="menu-card-price">Rp 15.000</p>
+
+      <label for="level-wonton-chili oil">Level Pedas:</label>
+      <select id="level-wonton-chili oil" class="level-select">
+        <option value="0">Tidak Pedas</option>
+        <option value="1">Level 1</option>
+        <option value="2">Level 2</option>
+        <option value="3">Level 3</option>
+      </select>
+      <button class="btn-add" data-id="1">Tambah ke Keranjang</button>
+    </div>
+
+    <!-- Wonton Kuah -->
+    <div class="menu-card">
+      <img src="img/wontonkuah.jpg" alt="Wonton Kuah" class="menu-card-img">
+      <h3 class="menu-card-title">Wonton Kuah</h3>
+      <p class="menu-card-price">Rp 17.000</p>
+
+      <label for="level-wonton-kuah">Level Pedas:</label>
+      <select id="level-wonton-kuah" class="level-select">
+        <option value="0">Tidak Pedas</option>
+        <option value="1">Level 1</option>
+        <option value="2">Level 2</option>
+        <option value="3">Level 3</option>
+      </select>
+      <button class="btn-add" data-id="2">Tambah ke Keranjang</button>
+    </div>
+
+    <!-- Mie Jebew -->
+    <div class="menu-card">
+      <img src="img/miejebew.jpg" alt="Mie Jebew" class="menu-card-img">
+      <h3 class="menu-card-title">Mie Jebew </h3>
+      <p class="menu-card-price">Rp 18.000</p>
+
+      <label for="level-mie-jebew">Level Pedas:</label>
+      <select id="level-mie-jebew" class="level-select">
+        <option value="0">Tidak Pedas</option>
+        <option value="1">Level 1</option>
+        <option value="2">Level 2</option>
+        <option value="3">Level 3</option>
+      </select>
+      <button class="btn-add" data-id="3">Tambah ke Keranjang</button>
+    </div>
+
+    <!-- Ceker Mercon -->
+    <div class="menu-card">
+      <img src="img/ceker.jpg" alt="Ceker Mercon" class="menu-card-img">
+      <h3 class="menu-card-title">Ceker Mercon </h3>
+      <p class="menu-card-price">Rp 12.000</p>
+
+      <label for="level-ceker-mercon">Level Pedas:</label>
+      <select id="level-ceker-mercon" class="level-select">
+        <option value="0">Tidak Pedas</option>
+        <option value="1">Level 1</option>
+        <option value="2">Level 2</option>
+        <option value="3">Level 3</option>
+      </select>
+      <button class="btn-add" data-id="3">Tambah ke Keranjang</button>
+    </div>
+  </div>
+</section>
+
+  <!-- Products Section -->
+  <section class="products" id="product">
+    <h2><span>Menu Favorit</span> Kami</h2>
+
+    <div class="row">
+      <div class="product-card">
+        <div class="product-icons">
+          <a href="#"><i data-feather="shopping-cart"></i></a>
+          <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+        </div>
+        <div class="product-image">
+          <img src="img/wonton.jpg" alt="Wonton Goreng" />
+        </div>
+        <div class="product-content">
+          <h3>Wonton Goreng</h3>
+          <div class="product-stars">
+            <i data-feather="star" class="star-full"></i><i data-feather="star" class="star-full"></i><i data-feather="star" class="star-full"></i><i data-feather="star" class="star-full"></i><i data-feather="star"></i>
+          </div>
+          <div class="product-price">IDR 15K</div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-icons">
+          <a href="#"><i data-feather="shopping-cart"></i></a>
+          <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+        </div>
+        <div class="product-image">
+          <img src="img/miejebew.jpg" alt="Mie Jebew" />
+        </div>
+        <div class="product-content">
+          <h3>Mie Jebew Pedas</h3>
+          <div class="product-stars">
+            <i data-feather="star" class="star-full"></i><i data-feather="star" class="star-full"></i><i data-feather="star" class="star-full"></i><i data-feather="star" class="star-full"></i><i data-feather="star"></i>
+          </div>
+          <div class="product-price">IDR 18K</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+  <h2><span>Kontak</span> Kami</h2>
+  <p>Hubungi kami untuk pemesanan atau kerja sama.</p>
+
+  <div class="row">
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3961.1013137180807!2d109.13270490000002!3d-6.878464299999994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6fb9004485c18b%3A0xed78021cc67905be!2sWonton%20Wonten!5e0!3m2!1sid!2sid!4v1762532295355!5m2!1sid!2sid" 
+      width="600"
+      height="450"
+      style="border:0;"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+
+    <form action="">
+      <div class="input-group">
+        <i data-feather="user"></i>
+        <input type="text" placeholder="Nama" />
+      </div>
+      <div class="input-group">
+        <i data-feather="mail"></i>
+        <input type="text" placeholder="Email" />
+      </div>
+      <div class="input-group">
+        <i data-feather="phone"></i>
+        <input type="text" placeholder="No HP" />
+      </div>
+      <button type="submit" class="btn">Kirim Pesan</button>
+    </form>
+  </div>
+</section>
+
+
+  <!-- Footer -->
+  <footer>
+    <div class="socials">
+      <a href="#"><i data-feather="instagram"></i></a>
+      <a href="#"><i data-feather="twitter"></i></a>
+      <a href="#"><i data-feather="facebook"></i></a>
+    </div>
+
+    <div class="links">
+      <a href="#home">Home</a>
+      <a href="#about">Tentang Kami</a>
+      <a href="#menu">Menu</a>
+      <a href="#contact">Kontak</a>
+    </div>
+
+    <div class="credit">
+      <p>Created by <a href="">fkazahra</a> | &copy; 2025.</p>
+    </div>
+  </footer>
+
+  <!-- Feather Icons -->
+  <script>feather.replace();</script>
+
+  <!-- JS -->
+  <script src="js/script.js"></script>
+</body>
+</html>
